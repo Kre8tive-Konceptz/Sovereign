@@ -1,0 +1,25 @@
+{
+  "repo": "Kre8tive-Konceptz/Sovereign",
+  "stack": [
+    ".py(16)",
+    ".md(9)",
+    ".txt(7)",
+    "no_ext(6)"
+  ],
+  "what_it_does": "SovereignDeck is the official UI console for the AiMetaverse. Featuring Kaleidoscope visuals, Planetary Agent grid, Total Recall logs, and Speak/Search interface, it's built in React + Tailwind and deploys via Cloudflare Pages with GoDaddy. Secure. Modular. Sovereign.",
+  "file_count": 77,
+  "gh_pages_url": "https://kre8tive-konceptz.github.io/Sovereign/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/downloads/AiKre8tive/SystemSync/20251221_034828/artifacts/SovereignAI/recorn/README (9).md",
+    "recovered://ALL-FILES/downloads/AiKre8tive/SystemSync/20251221_042935/artifacts/SovereignAI/recordings/README (15).md",
+    "recovered://ALL-FILES/downloads/AiKre8tive/SystemSync/20251221_042935/artifacts/SovereignAI/recorn/README (14).md",
+    "recovered://ALL-FILES/downloads/AiKre8tive/SystemSync/20251221_043157/artifacts/SovereignAI/recordings/README (17).md",
+    "recovered://ALL-FILES/downloads/AiKre8tive/SystemSync/20251221_043157/artifacts/SovereignAI/recorn/README (16).md",
+    "recovered://ALL-FILES/downloads/AiKre8tive/SystemSync/20251221_043235/artifacts/SovereignAI/recordings/README (2).md",
+    "recovered://ALL-FILES/downloads/AiKre8tive/SystemSync/20251221_043235/artifacts/SovereignAI/recorn/README (1).md",
+    "recovered://ALL-FILES/downloads/AiKre8tive/SystemSync/20251221_043648/artifacts/SovereignAI/recordings/README (6).md",
+    "recovered://ALL-FILES/downloads/AiKre8tive/SystemSync/20251221_043648/artifacts/SovereignAI/recorn/README (5).md",
+    "recovered://ALL-FILES/downloads/files (2)/mnt/user-data/outputs/c25-sovereign-hub/projects/agentik/README.md"
+  ],
+  "synced_at": "2026-12-21T21:26:19.143845"
+}
